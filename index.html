@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junho Verde - Conscientização Ambiental</title>
+    <style>
+        /* Estilos Gerais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: #333;
+            background-color: #f4f9f4;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0,1);
+        }
+
+        nav {
+            background-color: #1b5e20;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #81c784;
+        }
+
+        /* Banner Principal */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        /* Container de Conteúdo */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Seções */
+        section {
+            margin-bottom: 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h3 {
+            color: #2e7d32;
+            border-bottom: 2px solid #81c784;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Grid de Dicas */
+        .grid-dicas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #e8f5e9;
+            padding: 20px;
+            border-left: 5px solid #2e7d32;
+            border-radius: 4px;
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: #1b5e20;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Campanha Junho Verde</h1>
+        <p>Cuidar da Terra é cuidar do nosso futuro</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#importancia">Importância</a>
+        <a href="#dicas">Como Ajudar</a>
+    </nav>
+
+    <div class="hero">
+        <h2>Mês da Conscientização Ambiental</h2>
+        <p>Pequenas atitudes geram grandes impactos. Descubra como você pode fazer a diferença hoje mesmo.</p>
+    </div>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h3>O que é o Junho Verde?</h3>
+            <p>O <strong>Junho Verde</strong> é uma campanha nacional instituída para debater e conscientizar a sociedade sobre a importância da preservação dos ecossistemas naturais e da adoção de práticas sustentáveis. A escolha do mês faz referência ao <strong>Dia Mundial do Meio Ambiente</strong>, celebrado em 5 de junho.</p>
+            <p>O objetivo principal é incentivar ações que vão desde o plantio de árvores e a limpeza de espaços públicos até o consumo consciente e a reciclagem de resíduos.</p>
+        </section>
+
+        <section id="importancia">
+            <h3>Por que isso importa?</h3>
+            <p>Estamos enfrentando desafios climáticos globais sem precedentes. A destruição de habitats, a poluição dos oceanos e o desperdício de recursos naturais ameaçam a vida no planeta. O Junho Verde nos lembra que a responsabilidade é coletiva:</p>
+            <ul>
+                <li><strong>Preservação da Biodiversidade:</strong> Proteger a fauna e a flora locais.</li>
+                <li><strong>Saúde Pública:</strong> Ambientes limpos reduzem a proliferação de doenças.</li>
+                <li><strong>Futuro Sustentável:</strong> Garantir que as próximas gerações tenham acesso a água limpa e ar puro.</li>
+            </ul>
+        </section>
+
+        <section id="dicas">
+            <h3>Como fazer a sua parte</h3>
+            <p>Mudar hábitos diários é o caminho mais rápido para proteger o meio ambiente. Veja algumas dicas práticas:</p>
+            
+            <div class="grid-dicas">
+                <div class="card">
+                    <h4>1. Reduza o Plástico</h4>
+                    <p>Substitua sacolas plásticas por ecobags, evite canudos e copos descartáveis.</p>
+                </div>
+                <div class="card">
+                    <h4>2. Economize Água e Energia</h4>
+                    <p>Feche a torneira ao escovar os dentes, reduza o tempo no banho e apague as luzes ao sair.</p>
+                </div>
+                <div class="card">
+                    <h4>3. Separe o Lixo</h4>
+                    <p>Pratique a coleta seletiva na sua casa separando o lixo orgânico do reciclável.</p>
+                </div>
+                <div class="card">
+                    <h4>4. Consumo Consciente</h4>
+                    <p>Evite o desperdício de alimentos e dê preferência a produtores locais e marcas sustentáveis.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Campanha Junho Verde. Criado com foco na sustentabilidade.</p>
+    </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junho Verde - Conscientização Ambiental</title>
+    <style>
+        /* Estilos Gerais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: #333;
+            background-color: #f4f9f4;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0,1);
+        }
+
+        nav {
+            background-color: #1b5e20;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #81c784;
+        }
+
+        /* Banner Principal */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        /* Container de Conteúdo */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Seções */
+        section {
+            margin-bottom: 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h3 {
+            color: #2e7d32;
+            border-bottom: 2px solid #81c784;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Grid de Dicas */
+        .grid-dicas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #e8f5e9;
+            padding: 20px;
+            border-left: 5px solid #2e7d32;
+            border-radius: 4px;
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: #1b5e20;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Campanha Junho Verde</h1>
+        <p>Cuidar da Terra é cuidar do nosso futuro</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#importancia">Importância</a>
+        <a href="#dicas">Como Ajudar</a>
+    </nav>
+
+    <div class="hero">
+        <h2>Mês da Conscientização Ambiental</h2>
+        <p>Pequenas atitudes geram grandes impactos. Descubra como você pode fazer a diferença hoje mesmo.</p>
+    </div>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h3>O que é o Junho Verde?</h3>
+            <p>O <strong>Junho Verde</strong> é uma campanha nacional instituída para debater e conscientizar a sociedade sobre a importância da preservação dos ecossistemas naturais e da adoção de práticas sustentáveis. A escolha do mês faz referência ao <strong>Dia Mundial do Meio Ambiente</strong>, celebrado em 5 de junho.</p>
+            <p>O objetivo principal é incentivar ações que vão desde o plantio de árvores e a limpeza de espaços públicos até o consumo consciente e a reciclagem de resíduos.</p>
+        </section>
+
+        <section id="importancia">
+            <h3>Por que isso importa?</h3>
+            <p>Estamos enfrentando desafios climáticos globais sem precedentes. A destruição de habitats, a poluição dos oceanos e o desperdício de recursos naturais ameaçam a vida no planeta. O Junho Verde nos lembra que a responsabilidade é coletiva:</p>
+            <ul>
+                <li><strong>Preservação da Biodiversidade:</strong> Proteger a fauna e a flora locais.</li>
+                <li><strong>Saúde Pública:</strong> Ambientes limpos reduzem a proliferação de doenças.</li>
+                <li><strong>Futuro Sustentável:</strong> Garantir que as próximas gerações tenham acesso a água limpa e ar puro.</li>
+            </ul>
+        </section>
+
+        <section id="dicas">
+            <h3>Como fazer a sua parte</h3>
+            <p>Mudar hábitos diários é o caminho mais rápido para proteger o meio ambiente. Veja algumas dicas práticas:</p>
+            
+            <div class="grid-dicas">
+                <div class="card">
+                    <h4>1. Reduza o Plástico</h4>
+                    <p>Substitua sacolas plásticas por ecobags, evite canudos e copos descartáveis.</p>
+                </div>
+                <div class="card">
+                    <h4>2. Economize Água e Energia</h4>
+                    <p>Feche a torneira ao escovar os dentes, reduza o tempo no banho e apague as luzes ao sair.</p>
+                </div>
+                <div class="card">
+                    <h4>3. Separe o Lixo</h4>
+                    <p>Pratique a coleta seletiva na sua casa separando o lixo orgânico do reciclável.</p>
+                </div>
+                <div class="card">
+                    <h4>4. Consumo Consciente</h4>
+                    <p>Evite o desperdício de alimentos e dê preferência a produtores locais e marcas sustentáveis.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Campanha Junho Verde. Criado com foco na sustentabilidade.</p>
+    </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junho Verde - Conscientização Ambiental</title>
+    <style>
+        /* Estilos Gerais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: #333;
+            background-color: #f4f9f4;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0,1);
+        }
+
+        nav {
+            background-color: #1b5e20;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #81c784;
+        }
+
+        /* Banner Principal */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        /* Container de Conteúdo */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Seções */
+        section {
+            margin-bottom: 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h3 {
+            color: #2e7d32;
+            border-bottom: 2px solid #81c784;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Grid de Dicas */
+        .grid-dicas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #e8f5e9;
+            padding: 20px;
+            border-left: 5px solid #2e7d32;
+            border-radius: 4px;
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: #1b5e20;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Campanha Junho Verde</h1>
+        <p>Cuidar da Terra é cuidar do nosso futuro</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#importancia">Importância</a>
+        <a href="#dicas">Como Ajudar</a>
+    </nav>
+
+    <div class="hero">
+        <h2>Mês da Conscientização Ambiental</h2>
+        <p>Pequenas atitudes geram grandes impactos. Descubra como você pode fazer a diferença hoje mesmo.</p>
+    </div>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h3>O que é o Junho Verde?</h3>
+            <p>O <strong>Junho Verde</strong> é uma campanha nacional instituída para debater e conscientizar a sociedade sobre a importância da preservação dos ecossistemas naturais e da adoção de práticas sustentáveis. A escolha do mês faz referência ao <strong>Dia Mundial do Meio Ambiente</strong>, celebrado em 5 de junho.</p>
+            <p>O objetivo principal é incentivar ações que vão desde o plantio de árvores e a limpeza de espaços públicos até o consumo consciente e a reciclagem de resíduos.</p>
+        </section>
+
+        <section id="importancia">
+            <h3>Por que isso importa?</h3>
+            <p>Estamos enfrentando desafios climáticos globais sem precedentes. A destruição de habitats, a poluição dos oceanos e o desperdício de recursos naturais ameaçam a vida no planeta. O Junho Verde nos lembra que a responsabilidade é coletiva:</p>
+            <ul>
+                <li><strong>Preservação da Biodiversidade:</strong> Proteger a fauna e a flora locais.</li>
+                <li><strong>Saúde Pública:</strong> Ambientes limpos reduzem a proliferação de doenças.</li>
+                <li><strong>Futuro Sustentável:</strong> Garantir que as próximas gerações tenham acesso a água limpa e ar puro.</li>
+            </ul>
+        </section>
+
+        <section id="dicas">
+            <h3>Como fazer a sua parte</h3>
+            <p>Mudar hábitos diários é o caminho mais rápido para proteger o meio ambiente. Veja algumas dicas práticas:</p>
+            
+            <div class="grid-dicas">
+                <div class="card">
+                    <h4>1. Reduza o Plástico</h4>
+                    <p>Substitua sacolas plásticas por ecobags, evite canudos e copos descartáveis.</p>
+                </div>
+                <div class="card">
+                    <h4>2. Economize Água e Energia</h4>
+                    <p>Feche a torneira ao escovar os dentes, reduza o tempo no banho e apague as luzes ao sair.</p>
+                </div>
+                <div class="card">
+                    <h4>3. Separe o Lixo</h4>
+                    <p>Pratique a coleta seletiva na sua casa separando o lixo orgânico do reciclável.</p>
+                </div>
+                <div class="card">
+                    <h4>4. Consumo Consciente</h4>
+                    <p>Evite o desperdício de alimentos e dê preferência a produtores locais e marcas sustentáveis.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Campanha Junho Verde. Criado com foco na sustentabilidade.</p>
+    </footer>
+
+</body>
+</html>
+
